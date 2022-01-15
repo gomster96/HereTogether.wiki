@@ -7,7 +7,10 @@
 - [ERD]
 
 ### 🚥 규칙
-
+- [Ground Rule]
+- [Naming Convention]
+- [Commit Rule]
+- [Branch Rule]
 ### 🤔 스프린트 회의
 
 ### 📔 학습
