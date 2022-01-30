@@ -7,7 +7,7 @@
 - [ERD]
 
 ### 🚥 규칙
-- [Ground Rule]
+- [Ground Rule](https://github.com/gomster96/HereTogether/wiki/Ground-Rule)
 - [Naming Convention]
 - [Commit Rule](https://github.com/gomster96/HereTogether/wiki/Commit-Rule)
 - [Branch Rule](https://github.com/gomster96/HereTogether/wiki/Branch-Rule)
