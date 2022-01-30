@@ -2,7 +2,7 @@
 - [기술스택]
 - [기능]
 - [기획서](https://docs.google.com/presentation/d/1yWrE9XcvDe4gk9pk2wLZqr2yU29_-ouZtMgAGurXHpc/edit?usp=sharing)
-- [스토리]
+- [백로그](https://docs.google.com/spreadsheets/d/1g4xqQh8c84SCouH1KnDdFFCHOw3TI7fucC6DgKL4lK0/edit?usp=sharing)
 - [API]
 - [ERD]
 
