@@ -1,0 +1,4 @@
+- 변수, 함수 : `camelCase`
+- 컴포넌트, 클래스 : `PascalCase`
+- 상수 : `UPPERCASE_SNAKE_CASE`
+- 프론트엔드 폴더 : `kebab-case`
