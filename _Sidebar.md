@@ -1,7 +1,7 @@
 ### 📖 개발문서
 - [기술스택]
 - [기능]
-- [기획서]
+- [기획서](https://docs.google.com/presentation/d/1yWrE9XcvDe4gk9pk2wLZqr2yU29_-ouZtMgAGurXHpc/edit?usp=sharing)
 - [스토리]
 - [API]
 - [ERD]
