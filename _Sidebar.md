@@ -8,7 +8,7 @@
 
 ### 🚥 규칙
 - [Ground Rule](https://github.com/gomster96/HereTogether/wiki/Ground-Rule)
-- [Naming Convention]
+- [Naming Convention](https://github.com/gomster96/HereTogether/wiki/Naming-Convention)
 - [Commit Rule](https://github.com/gomster96/HereTogether/wiki/Commit-Rule)
 - [Branch Rule](https://github.com/gomster96/HereTogether/wiki/Branch-Rule)
 ### 🤔 스프린트 회의
