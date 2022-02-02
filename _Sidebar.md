@@ -12,7 +12,7 @@
 - [Commit Rule](https://github.com/gomster96/HereTogether/wiki/Commit-Rule)
 - [Branch Rule](https://github.com/gomster96/HereTogether/wiki/Branch-Rule)
 ### 🤔 스프린트 회의
-
+- [1주차 스프린트](https://github.com/gomster96/HereTogether/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 ### 📔 학습
 
 ### 🕙 데일리 스크럼
