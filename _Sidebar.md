@@ -19,4 +19,5 @@
 - [2/2 스크럼](https://github.com/gomster96/HereTogether/wiki/2%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2/3 스크럼](https://github.com/gomster96/HereTogether/wiki/2%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2/21 스크럼](https://github.com/gomster96/HereTogether/wiki/2-21-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2/22 스크럼](https://github.com/gomster96/HereTogether/wiki/%23-2%EC%9B%94-23%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ### 💭 회고
